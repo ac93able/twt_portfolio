@@ -1,0 +1,103 @@
+{
+  "basics": {
+    "name": "Anubhav Chaudhary",
+    "label": "Technical Writer & Content Writer",
+    "email": "anubhav02011993@gmail.com",
+    "phone": "+91-7837203394",
+    "summary": "A keen writer who seeks to engage deeply with words. With an academic background in engineering and years of professional experience in the technical domain as a Consultant, I have long operated at the intersection of logic and communication. During a reflective career break, I gravitated toward writing more earnestly, pursuing certifications in technical writing, API documentation, and content writing to give structure to an interest that had always lingered. Now, I stand at a thoughtful crossroads, where fiction meets functionality and storytelling meets strategy, bridging my analytical roots with my creative pursuits.",
+    "location": {
+      "countryCode": "IN"
+    }
+  },
+  "work": [
+    {
+      "name": "Capgemini",
+      "position": "Consultant",
+      "startDate": "2015",
+      "endDate": "2021",
+      "summary": "Worked as a System Analyst for a leading insurance client to provide production support services. Utilized B2B integration tools to manage and streamline data exchange between the client and vendors. Gained experience in problem-solving, stakeholder communication, and process optimization.",
+      "highlights": [
+        "Provided optimal business and technical solutions considering existing business processes, technical workflows, and client requirements",
+        "Conducted knowledge-sharing sessions for new team members and external associates",
+        "Created various knowledge management documents for the B2B teams",
+        "Utilized B2B integration tools to manage and streamline data exchange between the client and vendors"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Chitkara University",
+      "studyType": "Bachelor of Engineering",
+      "area": "Electronics and Communication Engineering",
+      "endDate": "2015",
+      "location": "Baddi, Himachal Pradesh, India"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Technical Writing",
+      "keywords": ["Technical Writing (Software)", "API Documentation", "Topic-based approach", "Minimalism", "Structured authoring", "REST API documentation", "DITA", "MSTP style guide"]
+    },
+    {
+      "name": "Authoring Tools",
+      "keywords": ["Oxygen XML Author", "MadCap Flare", "Confluence", "MS Word", "Google Docs", "Markdown"]
+    },
+    {
+      "name": "Content Writing",
+      "keywords": ["SEO-based Writing", "Copywriting", "Marketing Collaterals", "Video Script", "SOP Writing", "Product Description", "Ad Copy", "Social Media Post", "Email Writing", "Keyword Research", "Audience Persona", "Social Media Calendar"]
+    },
+    {
+      "name": "Graphics & Design",
+      "keywords": ["Snagit", "Draw.io", "Canva"]
+    },
+    {
+      "name": "Development & Version Control",
+      "keywords": ["Python", "JSON", "YAML", "GitHub", "Visual Studio Code"]
+    },
+    {
+      "name": "API Testing",
+      "keywords": ["REST APIs", "Postman", "Swagger"]
+    },
+    {
+      "name": "Project & Content Management",
+      "keywords": ["JIRA", "Agile", "WordPress", "Camtasia"]
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Technical Writing (Software)",
+      "issuer": "Tech Writer's Tribe LLP"
+    },
+    {
+      "name": "Fundamentals of API Documentation",
+      "issuer": "Tech Writer's Tribe LLP"
+    },
+    {
+      "name": "Content Writing Master Course",
+      "issuer": "IIM Skills"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Quick Start Guide on Tech Writers Tribe App",
+      "description": "Tech Writer Tribe App is a global platform for Technical Writers to interact, share, and communicate.",
+      "highlights": [
+        "Wrote a Quick Start Guide on Tech Writers Tribe App using MS Word and Markdown"
+      ]
+    },
+    {
+      "name": "User Guide on WhatsApp",
+      "description": "WhatsApp is an instant messaging and calling application.",
+      "highlights": [
+        "Created a User Guide on WhatsApp using MS Word"
+      ]
+    },
+    {
+      "name": "Getting Started with LinkedIn",
+      "description": "LinkedIn is a professional network platform that focuses on business and employment.",
+      "highlights": [
+        "Created a Getting Started Guide on LinkedIn using MS Word"
+      ]
+    }
+  ]
+}
